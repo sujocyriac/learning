@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Obsidian local UI state (changes constantly, machine-specific)
+.obsidian/workspace.json
+.obsidian/workspaces.json
+
+# Obsidian plugin code & per-plugin data (may contain API keys / regenerable)
+.obsidian/plugins/
+
+# Tool caches & local config
+.copilot/
+.claudian/
+.claude/
+.tasknotes/
+.smtcmp_json_db/
+.smtcmp_vector_db.tar.gz
+copilot/copilot-conversations/

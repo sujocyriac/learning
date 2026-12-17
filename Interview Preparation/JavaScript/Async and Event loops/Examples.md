@@ -1,0 +1,29 @@
+
+What if a promise take too much time, how to kill a async code after certain time
+
+
+```js
+const myPromise = new Promise((resolve, reject)=>{
+	setTimeout(()=>{
+		resolve("resolved")
+	}, 5000)
+})
+
+const promiseWithTimeout = (promise, delay) => {
+	 let timerId;
+	 
+	 const timoutPromise = new Promise((_, reject)=> {
+	 	timerId = setTimeout(()=> { 
+	 		reject( `timout execeeded, ${delay}`);
+	 	}, delay)	
+	 });
+	 
+	 Promise.race([promise, timoutPromise]).finally(()=> { clearTimeout(timerId)
+	 }).catch(e=> console.log(e, "in 1")); 
+ 
+}
+
+promiseWithTimeout(myPromise, 1000)
+
+myPromise.then(e=> console.log(e)).catch(e=> console.log(e))
+```
