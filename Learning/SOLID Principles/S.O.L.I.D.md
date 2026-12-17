@@ -1,5 +1,5 @@
---- title: Bouma-like English Movies date: 2026-12-18 tags: - movies - horror - thriller - occult aliases: - Gothic Horror List sources: - "https://www.imdb.com/" - "https://letterboxd.com/" status: completed rating: 5 
----
+ Source https://www.imdb.com/title/tt0397101/ 
+ Tag:: #horror
 
 
 SOLID is an acronym for <mark>five object-oriented design principles that help developers write software that is easier to maintain, test, and scale</mark>. Popularized by Robert C. Martin (
