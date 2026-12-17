@@ -5,7 +5,8 @@ tags:
 source: https://github.com/sujocyriac/learning/blob/main/build-tools/readme.md
 ---
 
-## Bundling
+## Bundling 
+
 
 Bundling is the process of packaging multiple files into a single file or a set of files. This is often done to reduce the number of HTTP requests needed to load a web page, which can improve performance.
 
