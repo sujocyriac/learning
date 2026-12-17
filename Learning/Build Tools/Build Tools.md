@@ -1,5 +1,7 @@
 ---
 tags:
+  - learning
+  - build-tools
 source: https://github.com/sujocyriac/learning/blob/main/build-tools/readme.md
 ---
 
