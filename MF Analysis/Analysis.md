@@ -3,7 +3,7 @@
 # Mutual Fund Portfolio Cleanup & Action Plan
 
 ## 1. SWITCH (Same Fund House — Use Groww "Update Amount" to Avoid STCG)
-Stop the active SIP first, then use Groww’s **Switch** button on **only the >1-year units** (hold the remaining <1-year units unt==il they cross 12 months so you pay ₹0 tax and ₹0 exit load):==
+Stop the active SIP first, then use Groww’s **Switch** button on **only the >1-year units** (hold the remaining <1-year units unt<mark>il they cross 12 months so you pay ₹0 tax and ₹0 exit load):</mark>
 
 
 | Fund Name (Switch Out From)                                    | Current Value | Action                  | Switch-In Target Fund                              |               Amount to Switch Today                |

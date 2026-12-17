@@ -15,7 +15,7 @@ updated: 2026-12-17
 
 # Tesco — SDE III (React Web Developer) Interview Prep
 
-> [!info] At a glance
+> [!NOTE] <!--easygit-callout:original=info,collapse=--> At a glance
 > - **Interview date:** Wednesday, **30 December 2026**
 > - **Role:** SDE III — React Web Developer (Senior IC + technical leadership)
 > - **Stack:** React 19 + TypeScript + React Server Components + Micro Front Ends
@@ -23,7 +23,7 @@ updated: 2026-12-17
 > - **Profile fit:** 15+ yrs enterprise frontend architecture, design systems, accessibility, agentic AI (Claude Code/Copilot); MobX + Redux/Redux-Saga background
 > - **Study notebook:** [Tesco Frontend Interview Prep (SDE-3) — NotebookLM](https://notebook.google.com/notebook/9ede85c4-d85e-49e9-9955-e1a51310b0dd)
 
-> [!tip] The real JD is NOT the generic React boilerplate
+> [!TIP] <!--easygit-callout:original=tip,collapse=--> The real JD is NOT the generic React boilerplate
 > The actual JD is React 19 + **React Server Components** + **Micro Front Ends**, with **Agentic AI (Claude Code / OpenCode / Tabnine)**, **95+ Lighthouse**, **Core Web Vitals**, **Autocannon/SlapperX** load testing, and heavy **accessibility tooling**. See §0 below — this is what will drive the technical deep-dive.
 
 ---
@@ -112,7 +112,7 @@ Loop is typically **4–5 rounds, 3–6 weeks** (reports of slow scheduling). Fr
 | 4 | Leadership / behavioural | ~1 hr | Scenario-based, STAR — genuinely eliminatory at Tesco |
 | 5 | Hiring manager | ~1 hr | Resume/architecture deep-dive, sometimes "team matching" |
 
-> [!warning] Watch out
+> [!WARNING] <!--easygit-callout:original=warning,collapse=--> Watch out
 > - **Down-leveling is common** — SDE III → SDE II, usually due to weak system design. The managerial round is explicitly used to "eliminate/downgrade."
 > - **TDD is non-negotiable** — write tests *first* in the IDE.
 > - A weak coding round can trigger a **1.5-hr "bar-raiser" re-test** instead of rejection.
@@ -159,7 +159,7 @@ Also reported: implement `map` live, and polyfills generally (`bind`, `filter`, 
 
 ## 4. JavaScript / React / TypeScript Questions
 
-> [!note] Source caveat
+> [!NOTE] <!--easygit-callout:original=note,collapse=--> Source caveat
 > Some React/TS questions below are from an editorial aggregate, not a confirmed Tesco transcript. **Bold** = confirmed across multiple Tesco reports.
 
 **JavaScript**
@@ -220,7 +220,7 @@ Also reported: implement `map` live, and polyfills generally (`bind`, `filter`, 
 - **Leadership situations expected of an SDE-3** — mentoring, leading without authority, interviewing/hiring
 - Walk me through your **current project, your role, and how you review code**
 
-> [!warning] This round is eliminatory and used to down-level. Have 4–5 tight STAR stories ready.
+> [!WARNING] <!--easygit-callout:original=warning,collapse=--> This round is eliminatory and used to down-level. Have 4–5 tight STAR stories ready.
 
 **STAR story bank (draft):**
 - Mouser Electronics **UVG strangler-fig migration** (architecture, incremental migration)

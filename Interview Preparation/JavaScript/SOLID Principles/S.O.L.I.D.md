@@ -1,5 +1,5 @@
 
-SOLID is an acronym for ==five object-oriented design principles that help developers write software that is easier to maintain, test, and scale==. Popularized by Robert C. Martin (
+SOLID is an acronym for <mark>five object-oriented design principles that help developers write software that is easier to maintain, test, and scale</mark>. Popularized by Robert C. Martin (
 
 The Five SOLID Principles
 

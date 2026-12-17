@@ -14,7 +14,7 @@ https://www.geeksforgeeks.org/javascript/what-is-an-event-loop-in-javascript/
 
 
 ##### Asynchronous vs Synchronous code
-![[sync-vs-async.png]]
+![](sync-vs-async.png)
 Synchronous code runs sequentially and blocks the main thread, meaning each operation must finish before the next one starts. Asynchronous code is non-blocking — you can start as many tasks as you want, and they run without freezing the main thread.
 
 <font color="#0070c0">**Q. Does JavaScript's async execution have a time limit — will it stop after some time?**</font>
