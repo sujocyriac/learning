@@ -1,19 +1,16 @@
 [
   "obsidian-icon-folder",
   "obsidian-linter",
-  "obsidian-admonition",
   "breadcrumbs",
-  "obsidian-list-callouts",
   "table-editor-obsidian",
   "obsidian-tasks-plugin",
   "highlightr-plugin",
   "copilot",
   "calendar",
   "editing-toolbar",
-  "pexels-banner",
   "code-suite",
   "drawio-obsidian",
   "handwriting",
   "easy-git",
-  "obsidian-git"
+  "obsidian-style-settings"
 ]

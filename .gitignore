@@ -16,3 +16,7 @@
 .smtcmp_json_db/
 .smtcmp_vector_db.tar.gz
 copilot/copilot-conversations/
+
+# Easy Git sync backups and local Obsidian theme CSS
+.easy-git-backup/
+.obsidian/themes/

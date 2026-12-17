@@ -1,0 +1,11 @@
+# Local-only tool data and caches — never sync these through Easy Git.
+# (Easy Git scans hidden dotfiles at the vault root and then can't read them
+# through Obsidian's vault API, which fails the sync with "Vault file not found".)
+.smtcmp_vector_db.tar.gz
+.smtcmp_json_db/**
+.tasknotes/**
+.copilot/**
+.claudian/**
+.claude/**
+.easygitignore
+.DS_Store
