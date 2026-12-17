@@ -1,4 +1,14 @@
+---
 
+tags:
+
+- learning
+
+- reasoning
+
+source: https://github.com/sujocyriac/learning/blob/main/reasoning/readme.md
+
+---
 
 
 SOLID is an acronym for <mark>five object-oriented design principles that help developers write software that is easier to maintain, test, and scale</mark>. Popularized by Robert C. Martin (
