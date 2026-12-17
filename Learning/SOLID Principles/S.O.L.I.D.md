@@ -1,3 +1,5 @@
+https://www.youtube.com/watch?v=kF7rQmSRlq0
+
 
 SOLID is an acronym for <mark>five object-oriented design principles that help developers write software that is easier to maintain, test, and scale</mark>. Popularized by Robert C. Martin (
 
