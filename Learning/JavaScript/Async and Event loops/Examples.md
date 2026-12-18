@@ -42,4 +42,4 @@ queueMicrotask(()=>{
 console.log(5)
 ```
 
-``51342`` 
+Outputs: ``51342`` 
