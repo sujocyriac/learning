@@ -10,7 +10,7 @@
 
 ## How to use this pack
 
-1. **Read the role decode and the 12-day plan first.** Know what they are testing before you study. → [[#^start-here|00 — Start Here]]
+1. **Read the role decode and the 12-day plan first.** Know what they are testing before you study — start with [00 — Start Here](Tesco-Interview-Prep/00-start.md).
 2. **Study one topic at a time and say answers out loud.** Senior interviews reward clarity and trade-offs, not memorised definitions.
 3. **Build two small demos if you can.** A React 19 + RSC app and a Module Federation shell with two remotes will do more for your confidence than ten more blog posts.
 4. **Prepare stories from your own experience.** The behavioural section has templates and examples; replace the details with real projects and real numbers.
@@ -34,8 +34,6 @@
 
 ---
 
-## Reading order
+## Suggested reading order
 
-[[Tesco-Interview-Prep/00-start|00 — Start Here]] → [[Tesco-Interview-Prep/01-react-19-rsc|01 — React 19 & RSC]] → [[Tesco-Interview-Prep/02-javascript-typescript|02 — JS & TS]] → [[Tesco-Interview-Prep/03-micro-frontends|03 — Micro Frontends]] → [[Tesco-Interview-Prep/04-performance-a11y-security|04 — Performance, A11y, Security, SEO & CSS]] → [[Tesco-Interview-Prep/05-testing-tooling-state|05 — Testing, Tooling, State, APIs & Agile]] → [[Tesco-Interview-Prep/06-system-design-coding|06 — System Design & Coding]] → [[Tesco-Interview-Prep/07-agentic-ai-behavioral|07 — Agentic AI, Behavioural & Leadership]] → [[Tesco-Interview-Prep/08-cheat-sheet|08 — Cheat Sheet]]
-
-^start-here
+[00 — Start Here](Tesco-Interview-Prep/00-start.md) → [01 — React 19 & RSC](Tesco-Interview-Prep/01-react-19-rsc.md) → [02 — JS & TS](Tesco-Interview-Prep/02-javascript-typescript.md) → [03 — Micro Frontends](Tesco-Interview-Prep/03-micro-frontends.md) → [04 — Performance, A11y, Security, SEO & CSS](Tesco-Interview-Prep/04-performance-a11y-security.md) → [05 — Testing, Tooling, State, APIs & Agile](Tesco-Interview-Prep/05-testing-tooling-state.md) → [06 — System Design & Coding](Tesco-Interview-Prep/06-system-design-coding.md) → [07 — Agentic AI, Behavioural & Leadership](Tesco-Interview-Prep/07-agentic-ai-behavioral.md) → [08 — Cheat Sheet](Tesco-Interview-Prep/08-cheat-sheet.md)
