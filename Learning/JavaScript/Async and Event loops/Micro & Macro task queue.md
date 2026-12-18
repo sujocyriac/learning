@@ -6,4 +6,5 @@ See this code below
 Promise.resolve("hello")=>then(e=>console.log(e)); 
 ```
 
-When Js run time execute this code  fier
+When Js run time execute this code  first an execution context is created, then Promise.resolve is added to the `call stack`  
+Q? What is execution context?
