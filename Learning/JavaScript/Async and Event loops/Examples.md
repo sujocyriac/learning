@@ -1,7 +1,6 @@
 
 What if a promise take too much time, how to kill a async code after certain time
 
-
 ```js
 const myPromise = new Promise((resolve, reject)=>{
 	setTimeout(()=>{
