@@ -859,4 +859,4 @@ export function memoize<Args extends unknown[], Result>(fn: (...args: Args) => R
 
 ---
 
-**Previous:** [05 — Testing, Tooling, State, APIs and Agile](05-testing-tooling-state.md) · **Next:** [07 — Agentic AI, Behavioural and Leadership](07-agentic-ai-behavioral.md) · [Index](../Tesco-Interview-Prep.md)
+**Previous:** [05 — Testing, Tooling, State, APIs and Agile](05%20—%20Testing,%20Tooling,%20State,%20APIs%20and%20Agile.md) · **Next:** [07 — Agentic AI, Behavioural and Leadership](07%20—%20Agentic%20AI,%20Behavioural%20and%20Leadership.md) · [Index](../Tesco-Interview-Prep.md)

@@ -184,7 +184,7 @@ Use this on 29–30 December. If you can explain each line in a sentence, you're
 - [ ] Read this cheat sheet and your two project one-pagers only.
 - [ ] Say your 60-second intro, two project stories and three STAR stories aloud.
 - [ ] Review the architecture diagram of your last MFE/React project; be able to draw it in 2 minutes.
-- [ ] Prepare 3 questions for each interviewer (see [00-start.md](00-start.md)).
+- [ ] Prepare 3 questions for each interviewer (see [00 — Start Here](00%20—%20Start%20Here.md)).
 - [ ] Check camera/mic/internet/backup hotspot; quiet room; water; notepad.
 - [ ] Confirm time/timezone/link; join 5 minutes early.
 - [ ] Sleep. Do not cram a new topic the night before.
@@ -193,4 +193,4 @@ Use this on 29–30 December. If you can explain each line in a sentence, you're
 
 ---
 
-**Previous:** [07 — Agentic AI, Behavioural and Leadership](07-agentic-ai-behavioral.md) · [Index](../Tesco-Interview-Prep.md)
+**Previous:** [07 — Agentic AI, Behavioural and Leadership](07%20—%20Agentic%20AI,%20Behavioural%20and%20Leadership.md) · [Index](../Tesco-Interview-Prep.md)

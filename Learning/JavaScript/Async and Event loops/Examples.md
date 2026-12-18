@@ -27,7 +27,7 @@ promiseWithTimeout(myPromise, 1000)
 myPromise.then(e=> console.log(e)).catch(e=> console.log(e))
 ```
 
-Execution Order how??-
+Execution Order how??- In this below example
 
 ```js
 Promise.resolve().then(e=>console.log(1));

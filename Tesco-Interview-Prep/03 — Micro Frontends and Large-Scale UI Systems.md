@@ -439,4 +439,4 @@ Remote load failure rate, error rate by remote/version, p75 LCP/INP/CLS, JS byte
 
 ---
 
-**Previous:** [02 — JavaScript and TypeScript](02-javascript-typescript.md) · **Next:** [04 — Performance, Accessibility, Security, SEO and CSS](04-performance-a11y-security.md) · [Index](../Tesco-Interview-Prep.md)
+**Previous:** [02 — JavaScript and TypeScript](02%20—%20JavaScript%20and%20TypeScript.md) · **Next:** [04 — Performance, Accessibility, Security, SEO and CSS](04%20—%20Performance,%20Accessibility,%20Security,%20SEO%20and%20CSS.md) · [Index](../Tesco-Interview-Prep.md)

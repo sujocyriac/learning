@@ -132,7 +132,7 @@ test('guest can search and see results', async ({ page }) => {
 - Use for design-system components, layout changes, MFE composition, CSS isolation checks.
 - Don't rely on visual tests alone; they don't verify semantics or behaviour.
 
-### 1.5 Accessibility testing (repeat from [section 04](04-performance-a11y-security.md))
+### 1.5 Accessibility testing (repeat from [section 04](04%20—%20Performance,%20Accessibility,%20Security,%20SEO%20and%20CSS.md))
 
 - Automated: `jest-axe`, `@axe-core/playwright`, Lighthouse, WAVE, Evinced.
 - Manual: keyboard-only, screen reader (NVDA/VoiceOver), zoom 200%/400%, contrast, reduced motion.
@@ -188,7 +188,7 @@ test('guest can search and see results', async ({ page }) => {
 - **Code splitting:** dynamic `import()`, route-based chunks, `React.lazy`.
 - **Source maps:** `eval-source-map` dev, `hidden-source-map`/`source-map` production (careful not to expose source).
 - **Dev server:** HMR, proxy, history API fallback.
-- **Module Federation:** see [section 03](03-micro-frontends.md).
+- **Module Federation:** see [section 03](03%20—%20Micro%20Frontends%20and%20Large-Scale%20UI%20Systems.md).
 
 **Babel:** JavaScript compiler; presets (`@babel/preset-env`, `@babel/preset-react`, `@babel/preset-typescript`), plugins, browserslist targets. Many modern stacks use SWC/esbuild instead; the concepts are the same (transpile, polyfill, syntax transform).
 
@@ -524,4 +524,4 @@ Acceptance criteria:
 
 ---
 
-**Previous:** [04 — Performance, Accessibility, Security, SEO and CSS](04-performance-a11y-security.md) · **Next:** [06 — System Design and Coding Exercises](06-system-design-coding.md) · [Index](../Tesco-Interview-Prep.md)
+**Previous:** [04 — Performance, Accessibility, Security, SEO and CSS](04%20—%20Performance,%20Accessibility,%20Security,%20SEO%20and%20CSS.md) · **Next:** [06 — System Design and Coding Exercises](06%20—%20System%20Design%20and%20Coding%20Exercises.md) · [Index](../Tesco-Interview-Prep.md)
