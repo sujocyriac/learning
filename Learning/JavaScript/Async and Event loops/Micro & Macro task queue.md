@@ -1,0 +1,1 @@
+While event loop runs and it pushes items for task queue (macro task queue) or micro task queue into call stack when it is empty 
