@@ -51,7 +51,7 @@ Tesco India hiring for senior IC engineering roles usually looks like this. Trea
 | 1. Recruiter / TA screen | 20–30 min call | Motivation, experience fit, notice period, salary expectations, location/hybrid | 2-minute story; know why Tesco; know your numbers |
 | 2. Online assessment or screening coding | HackerRank/CodeSignal or a take-home, or a short live exercise | JavaScript/TypeScript fundamentals, React, problem solving, code quality | Practice JS utility problems and React component building out loud |
 | 3. Technical deep dive | 60–90 min with 1–2 engineers | React internals, hooks, RSC, TypeScript, MFE, performance, testing, project deep dive | Be able to draw your architecture and defend decisions |
-| 4. System design / architecture | 60–75 min whiteboard or shared doc | Large-scale UI systems, MFE boundaries, SSR/CSR, caching, observability, rollout | Use the design framework in `06-system-design-coding.md` |
+| 4. System design / architecture | 60–75 min whiteboard or shared doc | Large-scale UI systems, MFE boundaries, SSR/CSR, caching, observability, rollout | Use the design framework in [06-system-design-coding.md](06-system-design-coding.md) |
 | 5. Hiring manager / leadership & values | 45–60 min | Ownership, influence, competing priorities, mentoring, hiring, inclusion, customer focus | Prepare STAR stories with metrics; align to Tesco's purpose |
 | 6. Bar-raiser / cross-functional panel (possible) | 45–60 min | Depth, collaboration, values, whether you raise the bar | Expect "tell me about a time…" and "what would you do differently?" |
 
@@ -120,17 +120,17 @@ Adjust around work and holidays. The minimum effective version is **2 hours on w
 
 | Date | Focus | Concrete tasks | Output |
 |---|---|---|---|
-| **Thu 18 Dec** | React 19 + RSC | Read `01-react-19-rsc.md`. Build or extend a small Next.js App Router demo with one server component, one client component, Suspense streaming, a Server Action, `useActionState` and `useOptimistic`. | A demo you can explain in 5 minutes |
+| **Thu 18 Dec** | React 19 + RSC | Read [01-react-19-rsc.md](01-react-19-rsc.md). Build or extend a small Next.js App Router demo with one server component, one client component, Suspense streaming, a Server Action, `useActionState` and `useOptimistic`. | A demo you can explain in 5 minutes |
 | **Fri 19 Dec** | Hooks, rendering, state | Re-derive hooks/lifecycle table from memory. Write `useDebounce`, `useFetch`, a context re-render example. Compare Zustand vs Redux Toolkit vs React Query. | 3 answers out loud; 2 coding utilities |
 | **Sat 20 Dec** | Micro Frontends | Build a minimal Module Federation shell + 2 remotes. Break it deliberately: mismatched React versions, remote down, CSS leak, route conflict. Write the fixes. | Architecture diagram + failure notes |
 | **Sun 21 Dec** | Performance | Run Lighthouse on a real page (mobile + desktop). Identify LCP element, long tasks, CLS causes. Write a 1-page optimisation plan. Learn CWV thresholds and RUM vs lab. | Before/after numbers |
 | **Mon 22 Dec** | Accessibility, SEO, security | Keyboard-test a page; run axe/WAVE/Lighthouse; test with VoiceOver or NVDA if available. Write a CSP for a React app with nonce + strict-dynamic. Explain SEO for an SSR page. | A11y audit checklist; CSP header |
 | **Tue 23 Dec** | Testing + tooling | Write RTL tests for a component, a Playwright happy path, a Jest coverage config at 90%, and an ESLint flat config. Review Webpack basics. | A test plan and CI pipeline sketch |
-| **Wed 24 Dec** | System design | Do two 45-minute designs from `06-system-design-coding.md` on a blank page. Record yourself. | 2 whiteboard diagrams |
+| **Wed 24 Dec** | System design | Do two 45-minute designs from [06-system-design-coding.md](06-system-design-coding.md) on a blank page. Record yourself. | 2 whiteboard diagrams |
 | **Thu 25 Dec** | Agentic AI + TypeScript | Write a spec-driven workflow for a real task. Practise TypeScript utility types and React typing. | A spec template and a 3-minute AI story |
 | **Fri 26 Dec** | Behavioural | Write 8 STAR stories. Say each in 2 minutes. Prepare your questions for Tesco. | A one-page story bank |
 | **Sat 27 Dec** | Full mock | 60-min technical mock + 45-min system design + 30-min behavioural. Have a friend or use a recorded self-mock. Fix the top 3 gaps. | Mock feedback list |
-| **Sun 28 Dec** | Coding + weak spots | Do 5 coding problems from `06-system-design-coding.md`. Revisit the two weakest areas. | Working code, spoken explanations |
+| **Sun 28 Dec** | Coding + weak spots | Do 5 coding problems from [06-system-design-coding.md](06-system-design-coding.md). Revisit the two weakest areas. | Working code, spoken explanations |
 | **Mon 29 Dec** | Light revision | Cheat sheet only. Re-read your project stories. Check interview logistics, camera, internet, ID, notes. Sleep early. | Calm, not crammed |
 | **Tue 30 Dec** | Interview day | Use the checklist below. | — |
 
@@ -142,7 +142,7 @@ Adjust around work and holidays. The minimum effective version is **2 hours on w
 
 - [ ] Confirm time, timezone, video link, interviewer names, and whether coding is in a shared editor.
 - [ ] Test camera, microphone, internet, and a backup hotspot. Join 5 minutes early.
-- [ ] Have open: `08-cheat-sheet.md`, your two project one-pagers, your STAR story bank, a blank notes page.
+- [ ] Have open: [08-cheat-sheet.md](08-cheat-sheet.md), your two project one-pagers, your STAR story bank, a blank notes page.
 - [ ] Water, notepad, and a quiet room. Tell housemates the slot.
 - [ ] For coding: think aloud, restate inputs/outputs, discuss edge cases, write small, test by hand, then optimise.
 - [ ] For design: clarify requirements, state assumptions, draw the simplest architecture first, then add depth.

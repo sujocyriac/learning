@@ -132,7 +132,7 @@ test('guest can search and see results', async ({ page }) => {
 - Use for design-system components, layout changes, MFE composition, CSS isolation checks.
 - Don't rely on visual tests alone; they don't verify semantics or behaviour.
 
-### 1.5 Accessibility testing (repeat from section 04)
+### 1.5 Accessibility testing (repeat from [section 04](04-performance-a11y-security.md))
 
 - Automated: `jest-axe`, `@axe-core/playwright`, Lighthouse, WAVE, Evinced.
 - Manual: keyboard-only, screen reader (NVDA/VoiceOver), zoom 200%/400%, contrast, reduced motion.
@@ -188,7 +188,7 @@ test('guest can search and see results', async ({ page }) => {
 - **Code splitting:** dynamic `import()`, route-based chunks, `React.lazy`.
 - **Source maps:** `eval-source-map` dev, `hidden-source-map`/`source-map` production (careful not to expose source).
 - **Dev server:** HMR, proxy, history API fallback.
-- **Module Federation:** see section 03.
+- **Module Federation:** see [section 03](03-micro-frontends.md).
 
 **Babel:** JavaScript compiler; presets (`@babel/preset-env`, `@babel/preset-react`, `@babel/preset-typescript`), plugins, browserslist targets. Many modern stacks use SWC/esbuild instead; the concepts are the same (transpile, polyfill, syntax transform).
 

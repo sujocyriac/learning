@@ -498,7 +498,7 @@ const [items, setItems] = useState<Item[]>([]);
 const [selected, setSelected] = useState<Item | null>(null);
 ```
 
-**Likely TypeScript questions:** `type` vs `interface`, `unknown` vs `any`, discriminated unions, generics, `satisfies`, `as const`, utility types, `ReactNode` vs `JSX.Element`, event types, typing `useRef`, typing a generic component, and how to type a `useActionState` action. Details are in `02-javascript-typescript.md`.
+**Likely TypeScript questions:** `type` vs `interface`, `unknown` vs `any`, discriminated unions, generics, `satisfies`, `as const`, utility types, `ReactNode` vs `JSX.Element`, event types, typing `useRef`, typing a generic component, and how to type a `useActionState` action. Details are in [02-javascript-typescript.md](02-javascript-typescript.md).
 
 ---
 
