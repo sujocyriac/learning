@@ -44,3 +44,11 @@ console.log(5)
 
 Outputs: ``51342`` 
 
+```js
+function recurisve() {
+	
+		recurisve();
+}
+
+recurisve()
+```
