@@ -6,5 +6,5 @@ See this code below
 Promise.resolve("hello")=>then(e=>console.log(e)); 
 ```
 
-When Js run time execute this code  first an execution context is created, then Promise.resolve is added to the `call stack`  
+When Js run time execute this code  first an execution context is created, then Promise.resolve is added to the `call stack`  This attches the then fn to the promise execuster. then promise executor is a web api it checks for whjere the promise is resolved if yes then it 
 Q? What is execution context?
