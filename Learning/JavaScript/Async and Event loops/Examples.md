@@ -26,3 +26,20 @@ promiseWithTimeout(myPromise, 1000)
 
 myPromise.then(e=> console.log(e)).catch(e=> console.log(e))
 ```
+
+Execution Order how??
+
+```js
+Promise.resolve().then(e=>console.log(1));
+
+setTimeout(()=>console.log(2), 10)
+
+queueMicrotask(()=>{
+ 	console.log(3);
+ 	queueMicrotask(()=>console.log(4))
+})
+
+console.log(5)
+```
+
+``51342`` 
