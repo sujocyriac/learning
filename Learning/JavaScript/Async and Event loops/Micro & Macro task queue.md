@@ -1,4 +1,4 @@
-# Micro & Macro task queue
+
 
 The event loop continuously checks whether the **call stack** is empty. Once it is, it pulls pending callbacks from the **microtask queue** and the **task queue (macrotask queue)** and pushes them onto the call stack to run.
 
