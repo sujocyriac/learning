@@ -3,7 +3,7 @@ epoch: 1797818897880
 mode: agent
 backendId: claude
 sessionId: "fa4cb3f0-6f1e-4a02-a0c0-87ed032e3305"
-topic: "can you add tags and soucre to this page"
+topic: "Stack & Heap tags and source"
 model: '{"baseModelId":"default","effort":"low"}'
 tags:
   - copilot-conversation
