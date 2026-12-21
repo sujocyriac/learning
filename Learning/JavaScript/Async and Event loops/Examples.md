@@ -52,3 +52,18 @@ function recurisve() {
 
 recurisve()
 ```
+
+```js
+function test() {
+    setInterval(()=>{
+
+queueMicrotask(()=>{
+
+console.log("hello")
+
+})
+
+},10)
+
+}
+```
