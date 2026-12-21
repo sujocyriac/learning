@@ -1,6 +1,6 @@
 # 02 — JavaScript and TypeScript
 
-> [← Back to index](../Tesco-Interview-Prep.md)
+> [← Back to index](../../Tesco-Interview-Prep.md)
 
 Senior frontend interviews use JS/TS questions to test whether you understand the language, not whether you memorised trivia. Answer with a definition, an example and a practical consequence.
 
@@ -453,4 +453,4 @@ function onChange(e: ChangeEvent<HTMLInputElement>) { setText(e.target.value); }
 
 ---
 
-**Previous:** [01 — React 19 and React Server Components](01%20—%20React%2019%20and%20React%20Server%20Components.md) · **Next:** [03 — Micro Frontends and Large-Scale UI Systems](03%20—%20Micro%20Frontends%20and%20Large-Scale%20UI%20Systems.md) · [Index](../Tesco-Interview-Prep.md)
+**Previous:** [01 — React 19 and React Server Components](01%20—%20React%2019%20and%20React%20Server%20Components.md) · **Next:** [03 — Micro Frontends and Large-Scale UI Systems](03%20—%20Micro%20Frontends%20and%20Large-Scale%20UI%20Systems.md) · [Index](../../Tesco-Interview-Prep.md)

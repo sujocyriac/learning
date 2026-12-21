@@ -1,6 +1,6 @@
 # 07 — Agentic AI, Behavioural and Leadership
 
-> [← Back to index](../Tesco-Interview-Prep.md)
+> [← Back to index](../../Tesco-Interview-Prep.md)
 
 ---
 
@@ -386,4 +386,4 @@ Use this in answers, genuinely:
 
 ---
 
-**Previous:** [06 — System Design and Coding Exercises](06%20—%20System%20Design%20and%20Coding%20Exercises.md) · **Next:** [08 — Last-Minute Cheat Sheet](08%20—%20Last-Minute%20Cheat%20Sheet.md) · [Index](../Tesco-Interview-Prep.md)
+**Previous:** [06 — System Design and Coding Exercises](06%20—%20System%20Design%20and%20Coding%20Exercises.md) · **Next:** [08 — Last-Minute Cheat Sheet](08%20—%20Last-Minute%20Cheat%20Sheet.md) · [Index](../../Tesco-Interview-Prep.md)

@@ -1,6 +1,6 @@
 # 08 — Last-Minute Cheat Sheet
 
-> [← Back to index](../Tesco-Interview-Prep.md)
+> [← Back to index](../../Tesco-Interview-Prep.md)
 
 Use this on 29–30 December. If you can explain each line in a sentence, you're ready.
 
@@ -193,4 +193,4 @@ Use this on 29–30 December. If you can explain each line in a sentence, you're
 
 ---
 
-**Previous:** [07 — Agentic AI, Behavioural and Leadership](07%20—%20Agentic%20AI,%20Behavioural%20and%20Leadership.md) · [Index](../Tesco-Interview-Prep.md)
+**Previous:** [07 — Agentic AI, Behavioural and Leadership](07%20—%20Agentic%20AI,%20Behavioural%20and%20Leadership.md) · [Index](../../Tesco-Interview-Prep.md)

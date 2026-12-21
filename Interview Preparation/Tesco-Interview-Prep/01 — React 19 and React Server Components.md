@@ -1,6 +1,6 @@
 # 01 — React 19 and React Server Components
 
-> [← Back to index](../Tesco-Interview-Prep.md)
+> [← Back to index](../../Tesco-Interview-Prep.md)
 
 This is the core of the technical round. You need three levels for each topic: **what it is**, **why it exists**, and **when you would choose it**.
 
@@ -588,4 +588,4 @@ React DevTools Profiler (render durations, why components rendered), browser Per
 
 ---
 
-**Previous:** [00 — Start Here](00%20—%20Start%20Here.md) · **Next:** [02 — JavaScript and TypeScript](02%20—%20JavaScript%20and%20TypeScript.md) · [Index](../Tesco-Interview-Prep.md)
+**Previous:** [00 — Start Here](00%20—%20Start%20Here.md) · **Next:** [02 — JavaScript and TypeScript](02%20—%20JavaScript%20and%20TypeScript.md) · [Index](../../Tesco-Interview-Prep.md)

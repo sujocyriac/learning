@@ -1,6 +1,6 @@
 # 04 — Performance, Accessibility, Security, SEO and CSS
 
-> [← Back to index](../Tesco-Interview-Prep.md)
+> [← Back to index](../../Tesco-Interview-Prep.md)
 
 This is where senior candidates separate themselves. The JD asks for **Core Web Vitals, 95+ Lighthouse, production performance baselines, WCAG AA, CSP, SEO, caching, four viewports and responsive layout**. Have numbers and a repeatable process.
 
@@ -418,4 +418,4 @@ Consent, facade, defer/async, self-host critical ones, SRI, CSP allowlist, sandb
 
 ---
 
-**Previous:** [03 — Micro Frontends and Large-Scale UI Systems](03%20—%20Micro%20Frontends%20and%20Large-Scale%20UI%20Systems.md) · **Next:** [05 — Testing, Tooling, State, APIs and Agile](05%20—%20Testing,%20Tooling,%20State,%20APIs%20and%20Agile.md) · [Index](../Tesco-Interview-Prep.md)
+**Previous:** [03 — Micro Frontends and Large-Scale UI Systems](03%20—%20Micro%20Frontends%20and%20Large-Scale%20UI%20Systems.md) · **Next:** [05 — Testing, Tooling, State, APIs and Agile](05%20—%20Testing,%20Tooling,%20State,%20APIs%20and%20Agile.md) · [Index](../../Tesco-Interview-Prep.md)

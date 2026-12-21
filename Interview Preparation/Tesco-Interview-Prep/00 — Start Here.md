@@ -1,6 +1,6 @@
 
 
-> [← Back to index](../Tesco-Interview-Prep.md)
+> [← Back to index](../../Tesco-Interview-Prep.md)
 
 ## 2. Decode the job description
 
@@ -212,4 +212,4 @@ Pick 2–3 per round; tailor to the interviewer.
 
 ---
 
-**Next:** [01 — React 19 and React Server Components](01%20—%20React%2019%20and%20React%20Server%20Components.md) · [Index](../Tesco-Interview-Prep.md)
+**Next:** [01 — React 19 and React Server Components](01%20—%20React%2019%20and%20React%20Server%20Components.md) · [Index](../../Tesco-Interview-Prep.md)

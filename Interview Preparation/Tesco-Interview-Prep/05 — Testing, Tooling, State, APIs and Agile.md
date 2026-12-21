@@ -1,6 +1,6 @@
 # 05 — Testing, Tooling, State, APIs and Agile
 
-> [← Back to index](../Tesco-Interview-Prep.md)
+> [← Back to index](../../Tesco-Interview-Prep.md)
 
 ---
 
@@ -524,4 +524,4 @@ Acceptance criteria:
 
 ---
 
-**Previous:** [04 — Performance, Accessibility, Security, SEO and CSS](04%20—%20Performance,%20Accessibility,%20Security,%20SEO%20and%20CSS.md) · **Next:** [06 — System Design and Coding Exercises](06%20—%20System%20Design%20and%20Coding%20Exercises.md) · [Index](../Tesco-Interview-Prep.md)
+**Previous:** [04 — Performance, Accessibility, Security, SEO and CSS](04%20—%20Performance,%20Accessibility,%20Security,%20SEO%20and%20CSS.md) · **Next:** [06 — System Design and Coding Exercises](06%20—%20System%20Design%20and%20Coding%20Exercises.md) · [Index](../../Tesco-Interview-Prep.md)

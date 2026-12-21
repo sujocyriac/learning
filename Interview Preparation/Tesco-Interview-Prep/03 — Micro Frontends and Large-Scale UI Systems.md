@@ -1,6 +1,6 @@
 # 03 — Micro Frontends and Large-Scale UI Systems
 
-> [← Back to index](../Tesco-Interview-Prep.md)
+> [← Back to index](../../Tesco-Interview-Prep.md)
 
 Tesco explicitly asks for **4 years of Micro Front Ends using React**, large-scale UI systems, SSR + CSR, design-system alignment and 4 viewports. This section gives you the architecture vocabulary and the failure stories senior interviewers look for.
 
@@ -439,4 +439,4 @@ Remote load failure rate, error rate by remote/version, p75 LCP/INP/CLS, JS byte
 
 ---
 
-**Previous:** [02 — JavaScript and TypeScript](02%20—%20JavaScript%20and%20TypeScript.md) · **Next:** [04 — Performance, Accessibility, Security, SEO and CSS](04%20—%20Performance,%20Accessibility,%20Security,%20SEO%20and%20CSS.md) · [Index](../Tesco-Interview-Prep.md)
+**Previous:** [02 — JavaScript and TypeScript](02%20—%20JavaScript%20and%20TypeScript.md) · **Next:** [04 — Performance, Accessibility, Security, SEO and CSS](04%20—%20Performance,%20Accessibility,%20Security,%20SEO%20and%20CSS.md) · [Index](../../Tesco-Interview-Prep.md)
