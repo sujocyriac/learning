@@ -1,4 +1,4 @@
-# 00 — Start Here
+
 
 > [← Back to index](../Tesco-Interview-Prep.md)
 
