@@ -53,17 +53,13 @@ function recurisve() {
 recurisve()
 ```
 
+
+**a function that creates another microtask**
 ```js
 function test() {
-    setInterval(()=>{
-
-queueMicrotask(()=>{
-
-console.log("hello")
-
-})
-
+    setInterval(()=>{ queueMicrotask(()=>{
+        console.log("hello")
+    })
 },10)
-
 }
 ```
