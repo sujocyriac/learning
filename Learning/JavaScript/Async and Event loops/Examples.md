@@ -54,12 +54,17 @@ recurisve()
 ```
 
 
-**a function that creates another microtask**
+**An example on microtask queue is blocking the macro task queue**
 ```js
-function test() {
-    setInterval(()=>{ queueMicrotask(()=>{
-        console.log("hello")
-    })
-},10)
+
+setTimeout(() => {
+  console.log("I will NEVER run");
+}, 0);
+
+function starve() {
+  queueMicrotask(starve); // or: Promise.resolve().then(starve)
 }
+
+starve();
+```
 ```
