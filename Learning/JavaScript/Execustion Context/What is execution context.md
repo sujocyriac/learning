@@ -8,9 +8,6 @@ tags:
 
 Execution context is the env (environment) in which the code is executed and it will provide all internal components code can access.
 
-~~It has 3 states~~ ~~1) Code Evaluation state~~ Environment Record ~~Execution context~~ Environment Record keeps track of variable bindings
-
-### Page 2
 
 **Execution Context States — (2)**
 
