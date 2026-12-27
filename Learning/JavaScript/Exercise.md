@@ -54,6 +54,10 @@ const myStringify = (value, seen = new WeakSet()) => {
 		}
 	
 			seen.add(value);
+			
+			try {
+			
+			}
 		
 		
 	}
