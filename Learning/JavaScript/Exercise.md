@@ -47,6 +47,10 @@ const myStringify = (value) => {
 		return String(value);
 	}
 	
+	if() {
+	
+	}
+	
 	return
 }
 
