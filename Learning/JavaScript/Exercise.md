@@ -27,7 +27,6 @@ const myStringify = (value) => {
 	}
 	
 	return
-
 }
 
 console.log(myStringify())
