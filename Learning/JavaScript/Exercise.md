@@ -27,12 +27,12 @@ const myStringify = (value) => {
 	}
 	
 	if(typeof value === "string" || value instanceof String) {
-	
+		
 	}
 	
 	return
 }
 
-console.log(myStringify())
+console.log(myStringify('heelo"k'))
 
 ```
