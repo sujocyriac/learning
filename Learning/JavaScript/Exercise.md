@@ -26,6 +26,8 @@ const myStringify = (value) => {
 		return `"null"`
 	}
 	
+	if(typeof )
+	
 	return
 }
 
