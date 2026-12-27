@@ -22,8 +22,8 @@ Write a function `myStringify(value)` that serializes a JavaScript value into a 
 ```js
 const escapeString = (str) => {
 	return str
-		.replace(/\\/g, "\\\")
-		.replace(/"/g, "//"")
+		.replace(/\\/g, "\\\\")
+		.replace(/"/g, "\"")
 }
 
 const myStringify = (value) => {
