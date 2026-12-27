@@ -50,7 +50,7 @@ const myStringify = (value, seen = new WeakSet()) => {
 	if(typeof value === "object") {
 	
 		if(seen.has(value)) {
-			
+			throw new TypeError("Converting circular structure to JSON");
 		}
 	
 			seen.add(value);
