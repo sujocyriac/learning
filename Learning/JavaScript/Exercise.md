@@ -48,7 +48,12 @@ const myStringify = (value, seen = new WeakSet()) => {
 	}
 	
 	if(typeof value === "object") {
-		seen.add(value);
+	
+		if(seen.has(value)) {
+			
+		}
+	
+			seen.add(value);
 		
 		
 	}
