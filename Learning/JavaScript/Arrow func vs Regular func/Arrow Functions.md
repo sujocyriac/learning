@@ -1,1 +1,1 @@
-The primary difference between 
+The primary difference between JavaScript **arrow functions and normal functions** lies in their syntax, how they bind the `this` keyword, and their ability to act as constructors. [[1](https://www.freecodecamp.org/news/the-difference-between-arrow-functions-and-normal-functions/), [2](https://www.geeksforgeeks.org/javascript/difference-between-regular-functions-and-arrow-functions/)]
