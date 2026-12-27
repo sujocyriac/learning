@@ -43,6 +43,10 @@ const myStringify = (value) => {
 	 	return Number.isFinite(value.valueOf()) ? String(value) : "null";
 	}
 	
+	if(typeof value === "booelan" || value instanceof Boolean) {
+		return String(value);
+	}
+	
 	return
 }
 
