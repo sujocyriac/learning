@@ -19,7 +19,9 @@ Write a function `myStringify(value)` that serializes a JavaScript value into a 
     - Throw a `TypeError("Converting circular structure to JSON")` instead of hitting a stack overflow _(hint: remember how `WeakSet` works with Heap references!)_
 
 
-```
+```js
+const myStringify = () => {
 
+}
 
 ```
