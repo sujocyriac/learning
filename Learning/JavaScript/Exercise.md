@@ -23,7 +23,7 @@ Write a function `myStringify(value)` that serializes a JavaScript value into a 
 const myStringify = (value) => {
 
 	if(["undefined", "function", "symbol"].includes(typeof value)) {
-		return "null"
+		return `"null"`
 	}
 	
 	return
