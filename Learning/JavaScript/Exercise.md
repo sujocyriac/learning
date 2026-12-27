@@ -39,6 +39,10 @@ const myStringify = (value) => {
 		return `"${escapeString(value)}"`
 	}
 	
+	if(typeof value === "number" || value instanceof Number) {
+	
+	}
+	
 	return
 }
 
