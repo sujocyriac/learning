@@ -40,18 +40,12 @@ const myStringify = (value) => {
 	}
 	
 	if(typeof value === "number" || value instanceof Number) {
-	
-		if(Number.isNaN(value) || !Number.isFinite(value)) {
-			return `"null"`
-		} else {
-			return 
-		}
-	
+	 	return Number.isFinite(value) ? String(value) : "null";
 	}
 	
 	return
 }
 
-console.log(myStringify(new String("sfdsdsdsd")))
+console.log(myStringify(new Number("sfdsdsdsd")))
 
 ```
