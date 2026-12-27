@@ -29,7 +29,7 @@ const escapeString = (str) => {
 		.replace(/\t/g, "\\t")	
 }
 
-const myStringify = (value) => {
+const myStringify = (value, seen = new WeakSet()) => {
 
 	if(["undefined", "function", "symbol"].includes(typeof value)) {
 		return `"null"`
@@ -47,8 +47,10 @@ const myStringify = (value) => {
 		return String(value);
 	}
 	
-	if() {
-	
+	if(typeof value === "object") {
+		seen.add(value);
+		
+		
 	}
 	
 	return
