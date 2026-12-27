@@ -24,6 +24,8 @@ const escapeString = (str) => {
 	return str
 		.replace(/\\/g, "\\\\")
 		.replace(/"/g, "\"")
+		.replace(/\n/g, "\\n")
+		
 }
 
 const myStringify = (value) => {
