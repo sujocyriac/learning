@@ -40,7 +40,7 @@ const myStringify = (value) => {
 	}
 	
 	if(typeof value === "number" || value instanceof Number) {
-	 	return Number.isFinite(value) ? String(value) : "null";
+	 	return Number.isFinite(value.valueOf()) ? String(value) : "null";
 	}
 	
 	return
