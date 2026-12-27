@@ -1,5 +1,6 @@
 
 Write a function `myStringify(value)` that serializes a JavaScript value into a JSON string **without** calling `JSON.stringify`.
+
 ### Requirements
 
 1. **Primitives:**
@@ -18,7 +19,6 @@ Write a function `myStringify(value)` that serializes a JavaScript value into a 
 4. **Circular References:**
     - Throw a `TypeError("Converting circular structure to JSON")` instead of hitting a stack overflow _(hint: remember how `WeakSet` works with Heap references!)_
 
-
 ```js
 const escapeString = (str) => {
 	return str
@@ -36,12 +36,12 @@ const myStringify = (value) => {
 	}
 	
 	if(typeof value === "string" || value instanceof String) {
-		return `"${escaseString(value)}"`
+		return `"${escapeString(value)}"`
 	}
 	
 	return
 }
 
-console.log(myStringify('heelo"k'))
+console.log(myStringify(new))
 
 ```
