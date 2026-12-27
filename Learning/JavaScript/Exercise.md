@@ -36,7 +36,7 @@ const myStringify = (value) => {
 	}
 	
 	if(typeof value === "string" || value instanceof String) {
-		retun
+		retun `"${escaseString(value)}"`
 	}
 	
 	return
