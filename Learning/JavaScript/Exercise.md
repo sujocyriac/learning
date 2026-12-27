@@ -46,6 +46,6 @@ const myStringify = (value) => {
 	return
 }
 
-console.log(myStringify(new Number("sfdsdsdsd")))
+console.log(myStringify(new Number(-300)))
 
 ```
