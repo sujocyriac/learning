@@ -37,3 +37,25 @@ Write a function `myStringify(value)` that serializes a JavaScript value into a 
         
 
 ### Starter Test Cases (TDD)
+
+```js 
+
+console.assert(myStringify(42) === "42");
+console.assert(myStringify("tesco") === '"tesco"');
+console.assert(myStringify(null) === "null");
+console.assert(myStringify(undefined) === undefined);
+console.assert(myStringify(NaN) === "null");
+console.assert(myStringify([1, "a", undefined, true]) === '[1,"a",null,true]');
+console.assert(
+  myStringify({ name: "Milk", price: 2, skip: undefined, fn: () => {} }) ===
+  '{"name":"Milk","price":2}'
+);
+console.assert(
+  myStringify({ a: { b: [1, { c: 3 }] } }) === '{"a":{"b":[1,{"c":3}]}}'
+);
+
+// Circular reference check
+const circular = { name: "Loop" };
+circular.self = circular;
+// Should throw TypeError instead of RangeError!
+```
