@@ -22,8 +22,14 @@ Write a function `myStringify(value)` that serializes a JavaScript value into a 
 ```js
 const myStringify = (value) => {
 
-	if()
+	if(typeof value in ["undefined", "function", "symbol"]) {
+		return "null"
+	}
+	
+	return
 
 }
+
+console.log(myStringify())
 
 ```
